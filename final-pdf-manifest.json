@@ -89,18 +89,18 @@
   },
   {
     "file": "6.1-transient-stability.pdf",
-    "pages": 93,
-    "expected_pages": 93,
-    "bytes": 83289839,
-    "sha256": "b0ee6404af1fc2f5cd32b032f4ca7259209c6da02755769e4a05520e33d7473b",
-    "footer_pages": 93
+    "pages": 94,
+    "expected_pages": 94,
+    "bytes": 25651624,
+    "sha256": "b6bad30f15ea50c72f54456fa663431c800d83819daca1058eff5f7b4691da73",
+    "footer_pages": 92
   },
   {
     "file": "6.2-small-signal-stability.pdf",
-    "pages": 119,
-    "expected_pages": 119,
-    "bytes": 47390506,
-    "sha256": "41ac255ebbccc1eb17587e30da315686b6ac45908f256a9a7a02f3a8203f7461",
-    "footer_pages": 119
+    "pages": 89,
+    "expected_pages": 89,
+    "bytes": 14278327,
+    "sha256": "8ac4854e56b30d50c504b3fc91da708b36c12d34d73cb11659acc75ea8abadc5",
+    "footer_pages": 87
   }
 ]
