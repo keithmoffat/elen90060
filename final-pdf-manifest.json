@@ -75,17 +75,17 @@
     "file": "4.1-voltage-control.pdf",
     "pages": 95,
     "expected_pages": 95,
-    "bytes": 8159259,
-    "sha256": "297092a4ce9a610c11bf6b5bed9e2a3e9fe01734b07e214bf8453ebe85795549",
+    "bytes": 8140902,
+    "sha256": "4413c36acfecded33c2349ed923951f2952b3f0daccbcc9de3c4426b5832ea9e",
     "footer_pages": 93
   },
   {
     "file": "5.1-voltage-collapse.pdf",
-    "pages": 94,
-    "expected_pages": 94,
-    "bytes": 27790003,
-    "sha256": "8605a5f840da15dae1e5940339e0cce7b9e1b9c7c7a21099f65a0544c00a435b",
-    "footer_pages": 94
+    "pages": 116,
+    "expected_pages": 116,
+    "bytes": 13561492,
+    "sha256": "a87e55cb67f5f96d1ec271280eae78c029d7557d313209540a0ae3f918a80dd7",
+    "footer_pages": 115
   },
   {
     "file": "6.1-transient-stability.pdf",
