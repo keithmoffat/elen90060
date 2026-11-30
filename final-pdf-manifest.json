@@ -3,81 +3,81 @@
     "file": "1.0-power-flow-review.pdf",
     "pages": 56,
     "expected_pages": 56,
-    "bytes": 1408274,
-    "sha256": "5fc8a8b0cf064fa9bb7566b199e433d2010a966b5cb44a28f08cb2867119225c",
+    "bytes": 1729723,
+    "sha256": "d20aadd2dd6941fb4dcbbfbc0cafb533d9e9c20c7ea1b2085492f2dafd490173",
     "footer_pages": 56
   },
   {
     "file": "1.1-newton-raphson-power-flow.pdf",
     "pages": 63,
     "expected_pages": 63,
-    "bytes": 4415917,
-    "sha256": "fb1d04c7907e1484e2af564041d96182a4d6763073352173da659e3bce63941f",
+    "bytes": 3541092,
+    "sha256": "564e7ded7bd94faebf2d34e13b5f77e6c6e486c841c7219b13d3f34297253bf7",
     "footer_pages": 63
   },
   {
     "file": "1.2-decoupled-power-flow.pdf",
     "pages": 41,
     "expected_pages": 41,
-    "bytes": 4153199,
-    "sha256": "f7aa3a1a487367b889413f3d3e7df655936abfca46c08de3f20be70353f99274",
+    "bytes": 4633965,
+    "sha256": "8f5b6174580fcb4b1368541e2a6b8f6c1a012a1a756b9401eb6bf08ca20f74aa",
     "footer_pages": 41
   },
   {
     "file": "1.3-linearized-power-flow.pdf",
     "pages": 60,
     "expected_pages": 60,
-    "bytes": 3470921,
-    "sha256": "ce2859144c2066279f075357279490d992528be68a79d6323d316bc7d6efb87d",
+    "bytes": 4453914,
+    "sha256": "fe394065aa12847042f581fca9b18ba3f6afbfadc5cd894e830e050fe585d706",
     "footer_pages": 60
   },
   {
     "file": "1.4-distribution-network-power-flow.pdf",
     "pages": 67,
     "expected_pages": 67,
-    "bytes": 11677883,
-    "sha256": "dc553745aa22a9a3450a333b3d2232f9e7385f2376aa9f164ae2aa7d48963129",
+    "bytes": 13607380,
+    "sha256": "3bd0400219f6446429312ed49b9f423d1f16c5cd36f65d13ae056bad957d9e53",
     "footer_pages": 67
   },
   {
     "file": "2.1-fault-analysis.pdf",
     "pages": 74,
     "expected_pages": 74,
-    "bytes": 1761612,
-    "sha256": "a4405a6e144a288bc7a1d12708ace22d86de97cf8b027c0cf472793238646d8a",
+    "bytes": 2505544,
+    "sha256": "5d475e213a956166c0c77aae1a41276a8819ab512f300f39b2d0fdb28bfae123",
     "footer_pages": 74
   },
   {
     "file": "2.2-protection.pdf",
     "pages": 52,
     "expected_pages": 52,
-    "bytes": 3360329,
-    "sha256": "e09f656f7c39e0e63e4883df9ab1e5b729bb051e3e2101fda93884506e64af67",
+    "bytes": 4624196,
+    "sha256": "b8012e5776f8c7da87ca0dc198f1af0b9f92dc62cfac15abe8a1268aaac07969",
     "footer_pages": 52
   },
   {
     "file": "3.1-power-system-dynamics.pdf",
-    "pages": 106,
-    "expected_pages": 106,
-    "bytes": 44349009,
-    "sha256": "15160f92b65dd6c03e28032d35b49d3c98a05043a831718bc33cb00b2563ab9a",
-    "footer_pages": 106
+    "pages": 105,
+    "expected_pages": 105,
+    "bytes": 10964536,
+    "sha256": "07e29c35da1cabbb3b75d463359c6f1bc32c7ec4bc8d5f1c4e32147b056d6b58",
+    "footer_pages": 103
   },
   {
     "file": "3.2-frequency-control.pdf",
-    "pages": 59,
-    "expected_pages": 59,
-    "bytes": 3997577,
-    "sha256": "b644f4c38d19150cb498174686ab63d802a413ebf395cfaae0ebbecf7e87880f",
+    "pages": 61,
+    "expected_pages": 61,
+    "bytes": 2942618,
+    "sha256": "007d006b64ae8626b1670acd6e3ddb062a5078cdf49d117ec9872ac95173dbdd",
     "footer_pages": 59
   },
   {
     "file": "4.1-voltage-control.pdf",
     "pages": 95,
     "expected_pages": 95,
-    "bytes": 20305991,
-    "sha256": "f447c1ea420679b4e718e5546a1fbf1b72727597db440486e4219fa20113204b",
-    "footer_pages": 95
+    "bytes": 8159259,
+    "sha256": "297092a4ce9a610c11bf6b5bed9e2a3e9fe01734b07e214bf8453ebe85795549",
+    "footer_pages": 93
   },
   {
     "file": "5.1-voltage-collapse.pdf",
