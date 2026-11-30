@@ -43,8 +43,8 @@
     "file": "2.1-fault-analysis.pdf",
     "pages": 74,
     "expected_pages": 74,
-    "bytes": 2505653,
-    "sha256": "ace6ce0e6c7a253ae2995f1ce0f9ea7b293b07e5e6715d6ec6d23d015cd0521b",
+    "bytes": 2505669,
+    "sha256": "c216387a019c47c4b3e1f43faca4efe857cdc66e578443ff30fa2cfc484ed7e3",
     "footer_pages": 74
   },
   {
@@ -67,8 +67,8 @@
     "file": "3.2-frequency-control.pdf",
     "pages": 61,
     "expected_pages": 61,
-    "bytes": 2942618,
-    "sha256": "007d006b64ae8626b1670acd6e3ddb062a5078cdf49d117ec9872ac95173dbdd",
+    "bytes": 2940917,
+    "sha256": "a1b0fe19e2e184e7d03b644ef334ea6c56f912da7a0a8fa4cce532d7d36be4c8",
     "footer_pages": 59
   },
   {
