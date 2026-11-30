@@ -3,56 +3,56 @@
     "file": "1.0-power-flow-review.pdf",
     "pages": 56,
     "expected_pages": 56,
-    "bytes": 1451919,
-    "sha256": "7bee0b45f8ff03ff230488f4a9c66ad56c05fa7698587065db2b57370f66cd51",
+    "bytes": 1408274,
+    "sha256": "5fc8a8b0cf064fa9bb7566b199e433d2010a966b5cb44a28f08cb2867119225c",
     "footer_pages": 56
   },
   {
     "file": "1.1-newton-raphson-power-flow.pdf",
     "pages": 63,
     "expected_pages": 63,
-    "bytes": 4438583,
-    "sha256": "76cd9bfd2da1f98b5d53e061953d811d3f259a40e6e82ba3e4226682b66ffda3",
+    "bytes": 4415917,
+    "sha256": "fb1d04c7907e1484e2af564041d96182a4d6763073352173da659e3bce63941f",
     "footer_pages": 63
   },
   {
     "file": "1.2-decoupled-power-flow.pdf",
     "pages": 41,
     "expected_pages": 41,
-    "bytes": 4167818,
-    "sha256": "9390ff1d9bda8ca3b8d9cbd53f37397682033772670e99a08cdfb81c01e7f84e",
+    "bytes": 4153199,
+    "sha256": "f7aa3a1a487367b889413f3d3e7df655936abfca46c08de3f20be70353f99274",
     "footer_pages": 41
   },
   {
     "file": "1.3-linearized-power-flow.pdf",
     "pages": 60,
     "expected_pages": 60,
-    "bytes": 3494987,
-    "sha256": "8fe3ab7c2a6d64a45bc5791c21b2aee9c6cec11ae8312ec482315e3a74d8c40a",
+    "bytes": 3470921,
+    "sha256": "ce2859144c2066279f075357279490d992528be68a79d6323d316bc7d6efb87d",
     "footer_pages": 60
   },
   {
     "file": "1.4-distribution-network-power-flow.pdf",
     "pages": 67,
     "expected_pages": 67,
-    "bytes": 11706243,
-    "sha256": "d820adcda50e333a3528fd761015768dcfb2252bcc33ae3dd1b29ae53acff822",
+    "bytes": 11677883,
+    "sha256": "dc553745aa22a9a3450a333b3d2232f9e7385f2376aa9f164ae2aa7d48963129",
     "footer_pages": 67
   },
   {
     "file": "2.1-fault-analysis.pdf",
     "pages": 74,
     "expected_pages": 74,
-    "bytes": 1791184,
-    "sha256": "dd772b0ff4e38abdb94a5745026c9798f7e269df334842f6e054e5ee5c8c5dd5",
+    "bytes": 1761612,
+    "sha256": "a4405a6e144a288bc7a1d12708ace22d86de97cf8b027c0cf472793238646d8a",
     "footer_pages": 74
   },
   {
     "file": "2.2-protection.pdf",
     "pages": 52,
     "expected_pages": 52,
-    "bytes": 3399629,
-    "sha256": "9438026004fd340a061b0e2452b6ca20a9add57ee36d6fd5d6bccebaeac62911",
+    "bytes": 3360329,
+    "sha256": "e09f656f7c39e0e63e4883df9ab1e5b729bb051e3e2101fda93884506e64af67",
     "footer_pages": 52
   },
   {
