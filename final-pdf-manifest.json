@@ -11,8 +11,8 @@
     "file": "1.1-newton-raphson-power-flow.pdf",
     "pages": 63,
     "expected_pages": 63,
-    "bytes": 3541092,
-    "sha256": "564e7ded7bd94faebf2d34e13b5f77e6c6e486c841c7219b13d3f34297253bf7",
+    "bytes": 3541053,
+    "sha256": "cbdaf6840b874ba02cf7e066ae3af96f8f30a92e8e8c914e47772ee2a5926b0f",
     "footer_pages": 63
   },
   {
@@ -27,8 +27,8 @@
     "file": "1.3-linearized-power-flow.pdf",
     "pages": 60,
     "expected_pages": 60,
-    "bytes": 4453914,
-    "sha256": "fe394065aa12847042f581fca9b18ba3f6afbfadc5cd894e830e050fe585d706",
+    "bytes": 4454106,
+    "sha256": "4dd0eb20cfee8f229b87ad6550f2153413f4d9d288f773d17a4f641de2e376a3",
     "footer_pages": 60
   },
   {
@@ -43,8 +43,8 @@
     "file": "2.1-fault-analysis.pdf",
     "pages": 74,
     "expected_pages": 74,
-    "bytes": 2505544,
-    "sha256": "5d475e213a956166c0c77aae1a41276a8819ab512f300f39b2d0fdb28bfae123",
+    "bytes": 2505653,
+    "sha256": "ace6ce0e6c7a253ae2995f1ce0f9ea7b293b07e5e6715d6ec6d23d015cd0521b",
     "footer_pages": 74
   },
   {
@@ -81,11 +81,11 @@
   },
   {
     "file": "5.1-voltage-collapse.pdf",
-    "pages": 116,
-    "expected_pages": 116,
-    "bytes": 13561492,
-    "sha256": "a87e55cb67f5f96d1ec271280eae78c029d7557d313209540a0ae3f918a80dd7",
-    "footer_pages": 115
+    "pages": 111,
+    "expected_pages": 111,
+    "bytes": 13357397,
+    "sha256": "ed79e71ea25b843c601c0bc592b367ca95a6a2c9cb6c89e48f8d12dcf78d7133",
+    "footer_pages": 109
   },
   {
     "file": "6.1-transient-stability.pdf",
